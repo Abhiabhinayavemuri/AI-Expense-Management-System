@@ -1,4 +1,4 @@
-﻿# AI Expense Management & Prediction System
+# AI Expense Management \& Prediction System
 
 
 
@@ -10,15 +10,11 @@ A full-stack web application to manage personal expenses, track monthly budgets,
 
 
 
-- **Frontend:** React, Vite
-
-- **Backend:** Python, FastAPI
-
-- **Database:** MySQL
-
-- **Machine Learning:** Scikit-learn
-
-- **Authentication:** JWT
+* **Frontend:** React, Vite
+* **Backend:** Python, FastAPI
+* **Database:** MySQL
+* **Machine Learning:** Scikit-learn
+* **Authentication:** JWT
 
 
 
@@ -26,25 +22,16 @@ A full-stack web application to manage personal expenses, track monthly budgets,
 
 
 
-- User registration and login
-
-- Secure JWT authentication
-
-- Add and delete expenses
-
-- Expense categorization
-
-- Monthly budget management
-
-- Dashboard with spending statistics
-
-- Spending by category charts
-
-- AI-based monthly expense forecasting
-
-- Unusual spending detection
-
-- CSV expense export
+* User registration and login
+* Secure JWT authentication
+* Add and delete expenses
+* Expense categorization
+* Monthly budget management
+* Dashboard with spending statistics
+* Spending by category charts
+* AI-based monthly expense forecasting
+* Unusual spending detection
+* CSV expense export
 
 
 
@@ -52,13 +39,10 @@ A full-stack web application to manage personal expenses, track monthly budgets,
 
 
 
-- Python 3.10+
-
-- Node.js 18+
-
-- MySQL 8+
-
-- Git
+* Python 3.10+
+* Node.js 18+
+* MySQL 8+
+* Git
 
 
 
@@ -66,7 +50,7 @@ A full-stack web application to manage personal expenses, track monthly budgets,
 
 
 
-### 1. Clone the Repository
+### 1\. Clone the Repository
 
 
 
@@ -80,7 +64,7 @@ cd AI-Expense-Management-System
 
 
 
-### 2. Database Setup
+### 2\. Database Setup
 
 
 
@@ -90,13 +74,13 @@ Create a MySQL database:
 
 ```sql
 
-CREATE DATABASE expense_ai;
+CREATE DATABASE expense\_ai;
 
 ```
 
 
 
-### 3. Backend Setup
+### 3\. Backend Setup
 
 
 
@@ -110,7 +94,7 @@ cd backend
 
 python -m venv venv
 
-.venvScriptsActivate
+.\\venv\\Scripts\\Activate
 
 pip install -r requirements.txt
 
@@ -118,7 +102,7 @@ pip install -r requirements.txt
 
 
 
-Create a `.env` file using `.env.example` and configure your database connection and a secure SECRET_KEY.
+Create a `.env` file using `.env.example` and configure your database connection and a secure SECRET\_KEY.
 
 
 
@@ -146,7 +130,7 @@ http://127.0.0.1:8001/docs
 
 
 
-### 4. Frontend Setup
+### 4\. Frontend Setup
 
 
 
@@ -178,55 +162,49 @@ http://localhost:5173
 
 
 
-- **Monthly Forecast:** Estimates future expenses based on recorded spending.
-
-- **Unusual Spending Detection:** Identifies potentially unusual expense patterns.
+* **Monthly Forecast:** Estimates future expenses based on recorded spending.
+* **Unusual Spending Detection:** Identifies potentially unusual expense patterns.
 
 
 
 ## Project Structure
 
-
-
-```text
-
 AI-Expense-Management-System/
 
-â”œâ”€â”€ backend/
+|
 
-â”‚   â”œâ”€â”€ app/
+|-- backend/
 
-â”‚   â”œâ”€â”€ requirements.txt
+|   |-- app/
 
-â”‚   â””â”€â”€ .env.example
+|   |-- requirements.txt
 
-â”œâ”€â”€ frontend/
+|   |-- .env.example
 
-â”‚   â”œâ”€â”€ src/
+|
 
-â”‚   â”œâ”€â”€ package.json
+|-- frontend/
 
-â”‚   â””â”€â”€ vite.config.js
+|   |-- src/
 
-â”œâ”€â”€ .gitignore
+|   |-- package.json
 
-â””â”€â”€ README.md
+|   |-- vite.config.js
 
-```
+|
 
+|-- .gitignore
 
+|-- README.md
 
 ## Notes
 
 
 
-- This project is developed for educational purposes.
-
-- Forecasts are estimates and depend on available expense history.
-
-- Unusual spending detection is a basic statistical indicator, not a fraud detector.
-
-- Do not use this application as a substitute for professional financial advice.
+* This project is developed for educational purposes.
+* Forecasts are estimates and depend on available expense history.
+* Unusual spending detection is a basic statistical indicator, not a fraud detector.
+* Do not use this application as a substitute for professional financial advice.
 
 
 
@@ -235,8 +213,4 @@ AI-Expense-Management-System/
 
 
 Developed as an AI-powered Expense Management project.
-
-
-
-
 
