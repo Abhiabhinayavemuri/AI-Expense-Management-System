@@ -54,13 +54,9 @@ A full-stack web application to manage personal expenses, track monthly budgets,
 
 
 
-```bash
-
 git clone https://github.com/Abhiabhinayavemuri/AI-Expense-Management-System.git
 
 cd AI-Expense-Management-System
-
-```
 
 
 
