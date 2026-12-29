@@ -90,7 +90,7 @@ Create a MySQL database:
 
 ```sql
 
-CREATE DATABASE expense\_ai;
+CREATE DATABASE expense\\\_ai;
 
 ```
 
@@ -110,7 +110,7 @@ cd backend
 
 python -m venv venv
 
-.\\venv\\Scripts\\Activate
+.\\\\venv\\\\Scripts\\\\Activate
 
 pip install -r requirements.txt
 
