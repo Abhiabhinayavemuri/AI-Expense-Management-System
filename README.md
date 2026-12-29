@@ -126,7 +126,7 @@ http://127.0.0.1:8001/docs
 
 
 
-### 4\. Frontend Setup
+### \### 4. Frontend Setup
 
 
 
@@ -163,7 +163,7 @@ http://localhost:5173
 
 
 
-## Project Structure
+## \## Project Structure
 
 AI-Expense-Management-System/
 
