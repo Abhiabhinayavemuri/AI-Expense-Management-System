@@ -10,15 +10,15 @@ A full-stack web application to manage personal expenses, track monthly budgets,
 
 
 
-\- **Frontend:** React, Vite
+- **Frontend:** React, Vite
 
-\- **Backend:** Python, FastAPI
+- **Backend:** Python, FastAPI
 
-\- **Database:** MySQL
+- **Database:** MySQL
 
-\- **Machine Learning:** Scikit-learn
+- **Machine Learning:** Scikit-learn
 
-\- **Authentication:** JWT
+- **Authentication:** JWT
 
 
 
@@ -26,25 +26,25 @@ A full-stack web application to manage personal expenses, track monthly budgets,
 
 
 
-\- User registration and login
+- User registration and login
 
-\- Secure JWT authentication
+- Secure JWT authentication
 
-\- Add and delete expenses
+- Add and delete expenses
 
-\- Expense categorization
+- Expense categorization
 
-\- Monthly budget management
+- Monthly budget management
 
-\- Dashboard with spending statistics
+- Dashboard with spending statistics
 
-\- Spending by category charts
+- Spending by category charts
 
-\- AI-based monthly expense forecasting
+- AI-based monthly expense forecasting
 
-\- Unusual spending detection
+- Unusual spending detection
 
-\- CSV expense export
+- CSV expense export
 
 
 
@@ -52,13 +52,13 @@ A full-stack web application to manage personal expenses, track monthly budgets,
 
 
 
-\- Python 3.10+
+- Python 3.10+
 
-\- Node.js 18+
+- Node.js 18+
 
-\- MySQL 8+
+- MySQL 8+
 
-\- Git
+- Git
 
 
 
@@ -90,7 +90,7 @@ Create a MySQL database:
 
 ```sql
 
-CREATE DATABASE expense\\\_ai;
+CREATE DATABASE expense_ai;
 
 ```
 
@@ -110,7 +110,7 @@ cd backend
 
 python -m venv venv
 
-.\\\\venv\\\\Scripts\\\\Activate
+.venvScriptsActivate
 
 pip install -r requirements.txt
 
@@ -118,7 +118,7 @@ pip install -r requirements.txt
 
 
 
-Create a `.env` file using `.env.example` and configure your database connection and a secure SECRET\_KEY.
+Create a `.env` file using `.env.example` and configure your database connection and a secure SECRET_KEY.
 
 
 
@@ -178,9 +178,9 @@ http://localhost:5173
 
 
 
-\- **Monthly Forecast:** Estimates future expenses based on recorded spending.
+- **Monthly Forecast:** Estimates future expenses based on recorded spending.
 
-\- **Unusual Spending Detection:** Identifies potentially unusual expense patterns.
+- **Unusual Spending Detection:** Identifies potentially unusual expense patterns.
 
 
 
@@ -220,13 +220,13 @@ AI-Expense-Management-System/
 
 
 
-\- This project is developed for educational purposes.
+- This project is developed for educational purposes.
 
-\- Forecasts are estimates and depend on available expense history.
+- Forecasts are estimates and depend on available expense history.
 
-\- Unusual spending detection is a basic statistical indicator, not a fraud detector.
+- Unusual spending detection is a basic statistical indicator, not a fraud detector.
 
-\- Do not use this application as a substitute for professional financial advice.
+- Do not use this application as a substitute for professional financial advice.
 
 
 
@@ -235,6 +235,7 @@ AI-Expense-Management-System/
 
 
 Developed as an AI-powered Expense Management project.
+
 
 
 
