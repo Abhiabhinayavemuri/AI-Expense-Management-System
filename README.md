@@ -1,4 +1,4 @@
-\# AI Expense Management \& Prediction System
+﻿# AI Expense Management & Prediction System
 
 
 
@@ -6,23 +6,23 @@ A full-stack web application to manage personal expenses, track monthly budgets,
 
 
 
-\## Tech Stack
+## Tech Stack
 
 
 
-\- \*\*Frontend:\*\* React, Vite
+\- **Frontend:** React, Vite
 
-\- \*\*Backend:\*\* Python, FastAPI
+\- **Backend:** Python, FastAPI
 
-\- \*\*Database:\*\* MySQL
+\- **Database:** MySQL
 
-\- \*\*Machine Learning:\*\* Scikit-learn
+\- **Machine Learning:** Scikit-learn
 
-\- \*\*Authentication:\*\* JWT
+\- **Authentication:** JWT
 
 
 
-\## Features
+## Features
 
 
 
@@ -48,7 +48,7 @@ A full-stack web application to manage personal expenses, track monthly budgets,
 
 
 
-\## Requirements
+## Requirements
 
 
 
@@ -62,11 +62,11 @@ A full-stack web application to manage personal expenses, track monthly budgets,
 
 
 
-\## Installation and Setup
+## Installation and Setup
 
 
 
-\### 1. Clone the Repository
+### 1. Clone the Repository
 
 
 
@@ -80,7 +80,7 @@ cd AI-Expense-Management-System
 
 
 
-\### 2. Database Setup
+### 2. Database Setup
 
 
 
@@ -96,7 +96,7 @@ CREATE DATABASE expense\\\_ai;
 
 
 
-\### 3. Backend Setup
+### 3. Backend Setup
 
 
 
@@ -122,7 +122,7 @@ Create a `.env` file using `.env.example` and configure your database connection
 
 
 
-\*\*Never upload your `.env` file or passwords to GitHub.\*\*
+**Never upload your `.env` file or passwords to GitHub.**
 
 
 
@@ -146,7 +146,7 @@ http://127.0.0.1:8001/docs
 
 
 
-\### 4. Frontend Setup
+### 4. Frontend Setup
 
 
 
@@ -174,17 +174,17 @@ http://localhost:5173
 
 
 
-\## AI Features
+## AI Features
 
 
 
-\- \*\*Monthly Forecast:\*\* Estimates future expenses based on recorded spending.
+\- **Monthly Forecast:** Estimates future expenses based on recorded spending.
 
-\- \*\*Unusual Spending Detection:\*\* Identifies potentially unusual expense patterns.
+\- **Unusual Spending Detection:** Identifies potentially unusual expense patterns.
 
 
 
-\## Project Structure
+## Project Structure
 
 
 
@@ -192,31 +192,31 @@ http://localhost:5173
 
 AI-Expense-Management-System/
 
-├── backend/
+â”œâ”€â”€ backend/
 
-│   ├── app/
+â”‚   â”œâ”€â”€ app/
 
-│   ├── requirements.txt
+â”‚   â”œâ”€â”€ requirements.txt
 
-│   └── .env.example
+â”‚   â””â”€â”€ .env.example
 
-├── frontend/
+â”œâ”€â”€ frontend/
 
-│   ├── src/
+â”‚   â”œâ”€â”€ src/
 
-│   ├── package.json
+â”‚   â”œâ”€â”€ package.json
 
-│   └── vite.config.js
+â”‚   â””â”€â”€ vite.config.js
 
-├── .gitignore
+â”œâ”€â”€ .gitignore
 
-└── README.md
+â””â”€â”€ README.md
 
 ```
 
 
 
-\## Notes
+## Notes
 
 
 
@@ -230,11 +230,12 @@ AI-Expense-Management-System/
 
 
 
-\## Author
+## Author
 
 
 
 Developed as an AI-powered Expense Management project.
+
 
 
 
